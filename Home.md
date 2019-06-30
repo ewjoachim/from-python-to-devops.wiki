@@ -1,0 +1,53 @@
+## Table of contents
+
+1. Web and HTTP
+    1. [[TCP & HTTP|tcp-and-http]]
+    1. [[HTTP Protocol: Requests & Response, URLs, Verbs, Status Codes, Headers, Bodies, Content Types|http-protocol]]
+    1. [[Browsers and HTTP, browser inspector|web-browser]]
+    1. [[Websites, Server side vs Ajax vs SPA|websites-server-side-spa]]
+    1. [[HTTP APIs, REST / RPC|api-rest-rpc]]
+    1. [[HTTP clients (requests, curl, Postman/Insomnia/...)|http-clients]]
+    1. [[CSS|css]]
+    1. [[Javascript|javascript]]
+    1. [[Security: HTTPS, security headers, XSS|security]]
+    1. [[DNS|dns]]
+    1. [[HTTP2|http2]]
+    1. [[Authentication, Cookies and JWT|authentication]]
+1. Web and Python
+    1. [[CGI, WSGI, Gunicorn/uwsgi (and ASGI)|cgi-wsgi-asgi]]
+    1. [[Flask (/Pyramid)|flask]]
+    1. [[Django/DRF (on the web side)|django-web]]
+    1. [[Nginx and edge proxy|nginx]]
+1. Task queues
+    1. [[A classic backend: RabbitMQ (also, Redis, Kafka...)|rabbitmq]]
+    1. [[Celery (flower)|celery]]
+    1. [[Dramatiq|dramatiq]]
+1. Database
+    1. [[Postgres, Psycopg|postgresql-psycopg]]
+    1. [[SQL Injections|sql-injections]]
+    1. [[Transactions|transactions]]
+    1. [[ORM. Django (on the models side)|django-models]]
+1. Unix, processes, etc
+    1. [[Unix concepts: Users, Processes, Exit codes, Signals, Env vars, Streams & redirections|unix]]
+    1. [[Bash|bash]]
+    1. [[SystemD, systemctl, journalctl|systemd]]
+1. Devops
+    1. [[DevOps, InfrastructureAsCode|devops]]
+    1. [[Monitoring|monitoring]]
+    1. [[Logging (Python logging, standard streams, rsyslog, structured logging)|logging]]
+    1. [[Error handling|error-handling]]
+    1. [[Load balancing, ZDD|load-balancing]]
+    1. [[Ansible|ansible]]
+    1. [[Vault|vault]]
+    1. [[12-factors|12-factors]]
+    1. [[Docker, Kubernetes/|docker-k8s]]
+    1. [["Cloud"|cloud]]
+    1. [[PythonAnywhere|pythonanywhere]]
+    1. [[S3 / Amazon Lambda|amazon]]
+1. Dev environment
+    1. [[Setuptools|setuptools]]
+    1. [[Dependeincies management: Virtualenv, Pipenv, poetry, lock files|dependencies-management]]
+    1. [[Linters and formatters, mypy|linters-formatters]]
+    1. [[Tox|tox]]
+    1. [[Online CI: TravisCI & CircleCI|online-ci]]
+    1. [[Docker compose|docker-compose]]
