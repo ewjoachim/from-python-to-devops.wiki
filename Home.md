@@ -1,7 +1,7 @@
 ## Table of contents
 
 1. Web and HTTP
-    1. [[TCP & HTTP]]
+    1. [[TCP and HTTP]]
     1. [[HTTP Protocol: Requests & Response, URLs, Verbs, Status Codes, Headers, Bodies, Content Types]]
     1. [[Browsers and HTTP, browser inspector]]
     1. [[Websites, Server side vs Ajax vs SPA]]
@@ -49,5 +49,5 @@
     1. [[Dependeincies management: Virtualenv, Pipenv, poetry, lock files]]
     1. [[Linters and formatters, mypy]]
     1. [[Tox]]
-    1. [[Online CI: TravisCI & CircleCI]]
+    1. [[Online CI: TravisCI and CircleCI]]
     1. [[Docker compose]]
