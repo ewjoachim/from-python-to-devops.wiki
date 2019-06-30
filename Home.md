@@ -2,7 +2,7 @@
 
 1. Web and HTTP
     1. [[TCP and HTTP]]
-    1. [[HTTP Protocol: Requests & Response, URLs, Verbs, Status Codes, Headers, Bodies, Content Types]]
+    1. [[HTTP Protocol]]
     1. [[Browsers and HTTP, browser inspector]]
     1. [[Websites, Server side vs Ajax vs SPA]]
     1. [[HTTP APIs, REST / RPC]]
