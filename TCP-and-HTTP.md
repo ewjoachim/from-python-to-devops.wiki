@@ -25,7 +25,7 @@ GET / HTTP/1.1
 Host: example.com
 ```
 
-Now we have enough information to answer in our first tab:
+- Now we have enough information to answer in our first tab:
 ```
 HTTP/1.1 200 OK
 Content-Type: text/plain
