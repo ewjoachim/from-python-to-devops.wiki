@@ -1,7 +1,11 @@
+## Theory
+
 - 7 OSI layers, short introduction: https://www.techopedia.com/2/27094/networks/an-introduction-to-the-osi-model
 - In particular, TCP/IP: https://en.wikipedia.org/wiki/Internet_protocol_suite (and mention that UDP also exists)
 - The application layer
-- Example: netcat (`nc`):
+- netcat (`nc`)
+
+## Experiments
 
 ```console
 # Computer 1:
