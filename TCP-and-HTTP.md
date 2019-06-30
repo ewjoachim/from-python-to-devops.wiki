@@ -17,15 +17,12 @@ $ nc ip-of-computer-1 12345
 $ nc -l 12345
 ```
 Head your browser to http://localhost:12345/youpi
-```
 
 - In another tab, use netcat to simulate a client:
-
 ```console
 $ nc -l example.com 80
 GET / HTTP/1.1
 Host: example.com
-
 ```
 
 Now we have enough information to answer in our first tab:
