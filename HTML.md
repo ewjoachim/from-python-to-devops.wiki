@@ -1,5 +1,7 @@
 (Assuming the learner knows a bit about HTML already, it's a refresher)
 
+# Theory
+
 ## Tags to know:
 ### Structure
 - `doctype`
@@ -33,7 +35,7 @@
 - Accessibility - https://developer.mozilla.org/en-US/docs/Learn/Accessibility/HTML
 
 
-### Experiment
+# Experiment
 Make... Something (with, say, bootstrap 4) - https://getbootstrap.com/docs/4.3/getting-started/introduction/
 ```html
 <!doctype html>
