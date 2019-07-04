@@ -5,7 +5,7 @@
     1. [[HTTP Protocol]]
     1. [[Browsers and HTTP, browser inspector]]
     1. [[Websites, Server side vs Ajax vs SPA]]
-    1. [[HTTP APIs, REST / RPC]]
+    1. [[HTTP APIs, REST and RPC]]
     1. [[HTTP clients (requests, curl, Postman/Insomnia/...)]]
     1. [[HTML]]
     1. [[CSS]]
