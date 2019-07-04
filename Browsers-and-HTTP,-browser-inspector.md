@@ -2,11 +2,21 @@
 
 The web as experienced by a browser (excluding API calls from within Javascript) is a subset of the HTTP experience:
 
+- From a really basic standpoint, a browser is a program that does the following:
+  - When a page is accessed through the address bar or a link, make a GET request to the corresponding URL, expecting HTML
+  - Download the HTML, parse it, download associated resources (CSS, JS, fonts, images, ...)
+  - Display the HTML with the CSS style. Execute the Javascript that can run logic, trigger page modifications and do HTTP calls to APIs
+  - If a form is submitted, make a POST request, sending all the values of the `<input>` elements along
+  - If a 301 or 302 is received, make a GET request to the url pointed by the "Location" header
+  - If a 401 is received, ask the user for credentials, then redo the request with ["Basic auth"](https://fr.wikipedia.org/wiki/Authentification_HTTP#M%C3%A9thode_%C2%AB_Basic_%C2%BB)
+
+Consequences:
 - Only GET is used for 99% (personnal estimate) of pages, `POST` when you validate a form. Other verbs do not exist.
-- When you load a page, its contents are expected to be HTML. This HTML page can link to resources, expected to be CSS, JS, images. CSS itself cas link to fonts. Except when downloading a file and using an API, these are the types a browser interacts with.
-- Browser only has hardcoded specific reaction to very few status codes (401, 30X)
-- Browser interacts with cookies, and cache
-- The browser inspector allows you to have a lot of information on what the browser sends and recieve
+- When you load a page, its contents are expected to be HTML. This HTML page can link to resources, expected to be CSS, JS, images. CSS itself can link to fonts. Except when downloading a file and using an API, these are (more or less) the only types a browser frequently interacts with.
+- Browser only has hardcoded specific reaction to very few status codes (401, 301, 302)
+- Browser interacts with cookies, and cache and a lot of different headers
+
+The browser inspector allows you to have a lot of information on what the browser sends and receives, especially, see the network tab.
 
 ## Experiments
 
