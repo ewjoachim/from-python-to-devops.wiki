@@ -15,39 +15,83 @@ Visit different website, identify what happens using the inspector
 Using a python script (speaking to the socket directly), have fun (implement basic auth ? or cookies ? or... whatever)
 
 ```python
+import dataclasses
 import socketserver
+from http import HTTPStatus
+from typing import Dict, Optional
+import logging
+
+def serve(request: "Request") -> "Response":
+    return Response(
+        status=HTTPStatus.OK,
+        headers={"Content-Type": "text/html", "Set-Cookie": f"name={d['name']}"},
+        body=body.encode("utf-8"),
+    )
+
+
+@dataclasses.dataclass
+class Request:
+    method: str
+    path: str
+    headers: Dict[str, str]
+    body: Optional[bytes]
+
+    def __str__(self):
+        return f"{self.method} {self.path}\nheaders: {self.headers}\nbody: {self.body}"
+
+
+@dataclasses.dataclass
+class Response:
+    status: HTTPStatus
+    headers: Dict[str, str]
+    body: bytes
+
+    def compute_content_length(self):
+        self.headers["Content-Length"] = str(len(self.body))
+
+    @property
+    def status_line(self):
+        return f"{int(self.status)} {self.status.phrase}"
+
+    def __str__(self):
+        return f"{self.status_line}\nheaders: {self.headers}\nbody: {self.body}"
 
 
 class HTTPRequestHandler(socketserver.StreamRequestHandler):
     def handle(self):
         # self.request is the TCP socket connected to the client
-        method, path, protocol = self.rfile.readline().strip().split()
+        method, path, protocol = self.rfile.readline().decode("utf-8").strip().split()
         headers = {}
 
         for line in iter(self.rfile.readline, b"\r\n"):
-            line = line.strip()
+            line = line.strip().decode("utf-8")
             if not line:
                 break
-            name, value = line.split(b": ", 1)
+            name, value = line.split(": ", 1)
             headers[name] = value
 
-        body = None
-        if b"Content-Length" in headers:
-            body = self.rfile(int(headers[b"Content-Length"]))
-        print(method, path, headers, body)
-        # just send back the same data, but upper-cased
-        self.request.sendall(
-            b"""HTTP/1.1 200 Ok
-Content-Type: text/plain
-Content-Length: 11
+        body: Optional[bytes] = None
+        if "Content-Length" in headers:
+            body = self.rfile.read(int(headers["Content-Length"]))
 
-Hello World"""
-        )
+        request = Request(method=method, body=body, headers=headers, path=path)
+        logging.info(request)
+        response = serve(request)
+        response.compute_content_length()
+        logging.info(response)
+
+        headers = (
+            f"""HTTP/1.1 {response.status_line}"""
+            + "\n".join(f"{key}: {value}" for key, value in response.headers.items())
+        ).encode("utf-8")
+        self.wfile.write((headers + b"\n\n" + response.body).replace(b"\n", b"\r\n"))
 
 
 if __name__ == "__main__":
-    HOST, PORT = "localhost", 9999
-
-    with socketserver.TCPServer((HOST, PORT), HTTPRequestHandler) as server:
+    host, port = "localhost", 8889  # random.randint(8000, 9000)
+    logging.basicConfig(level="INFO")
+    print(f"http://{host}:{port}")
+    with socketserver.TCPServer((host, port), HTTPRequestHandler) as server:
         server.serve_forever()
+
 ```
