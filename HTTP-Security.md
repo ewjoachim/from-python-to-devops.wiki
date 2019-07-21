@@ -21,10 +21,10 @@ https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
 
 ## XSS
 
+- (self)
 - Stored
 - Reflected
 - Dom
-- (self)
 
 # Experiment
 
