@@ -3,6 +3,7 @@
 ## OWASP Top 10
 
 https://www.owasp.org/index.php/Top_10-2017_Top_10
+(https://xkcd.com/327/)
 
 ## Security headers
 
