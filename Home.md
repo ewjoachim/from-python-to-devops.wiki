@@ -10,7 +10,7 @@
     1. [[HTML]]
     1. [[CSS]]
     1. [[Javascript]]
-    1. [[Security: HTTPS, security headers & CORS, XSS]]
+    1. [[HTTP Security]]
     1. [[DNS]]
     1. [[HTTP2]]
     1. [[Authentication, Cookies and JWT]]
