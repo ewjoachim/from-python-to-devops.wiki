@@ -1,5 +1,7 @@
 ## HTTPS
 
+https://www.cloudflare.com/learning/ssl/what-happens-in-a-tls-handshake/
+
 ## OWASP Top 10
 
 https://www.owasp.org/index.php/Top_10-2017_Top_10
@@ -19,6 +21,8 @@ https://www.owasp.org/index.php/Top_10-2017_Top_10
 ## CORS
 
 https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
+
+## CSRF
 
 ## XSS
 
