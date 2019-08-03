@@ -23,7 +23,6 @@
 1. Task queues
     1. [[A classic backend: RabbitMQ (also, Redis, Kafka...)]]
     1. [[Celery (flower)]]
-    1. [[Dramatiq]]
 1. Database
     1. [[Postgres, Psycopg]]
     1. [[SQL Injections]]
