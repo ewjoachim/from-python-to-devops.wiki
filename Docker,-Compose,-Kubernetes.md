@@ -5,7 +5,7 @@ Docker
 - Docker images, layers etc
 - docker run
 - docker exec
-- Dockerfile
+- Dockerfile & docker build (& tag)
   - FROM
   - LABEL
   - USER
@@ -19,6 +19,8 @@ Docker
 - mouting / volumes
 - port forwarding
 - env vars
+- Other docker commands:
+  - docker commit, cp, diff, logs, images, kill/stop/start/restart, ps, system prune -af
 
 Docker compose
 
