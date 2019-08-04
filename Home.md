@@ -18,7 +18,7 @@
 1. Web and Python
     1. [[Python web interface]]
     1. [[Flask (/Pyramid)]]
-    1. [[Django/DRF (on the web side)]]
+    1. [[Django and DRF]]
     1. [[Nginx and edge proxy]]
 1. Task queues
     1. [[A classic backend: RabbitMQ (also, Redis, Kafka...)]]
