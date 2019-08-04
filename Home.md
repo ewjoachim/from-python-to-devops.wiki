@@ -16,7 +16,7 @@
     1. [[Authentication, Cookies and JWT]]
     1. [[Websockets]]
 1. Web and Python
-    1. [[Python-web-interface]]
+    1. [[Python web interface]]
     1. [[Flask (/Pyramid)]]
     1. [[Django/DRF (on the web side)]]
     1. [[Nginx and edge proxy]]
