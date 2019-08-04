@@ -17,7 +17,7 @@
     1. [[Websockets]]
 1. Web and Python
     1. [[Python web interface]]
-    1. [[Flask (/Pyramid)]]
+    1. [[Flask]]
     1. [[Django and DRF]]
     1. [[Nginx and edge proxy]]
 1. Task queues
