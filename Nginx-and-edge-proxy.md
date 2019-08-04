@@ -14,4 +14,9 @@ How do nginx can discuss with gunicorn/uwsgi:
 - Unix socket
 - http://docs.gunicorn.org/en/stable/deploy.html
 
+Exercise: given a empty debian docker, install and configure nginx to do the following:
+- Proxy to a Python app with appropriate headers (check it !)
+- Serve static files
+- Serve a specific 500 page that is json
+- Serve a static file after python auth (just `?auth=true`)
 
