@@ -41,7 +41,7 @@
     1. [[Ansible]]
     1. [[Vault]]
     1. [[12-factors]]
-    1. [[Docker, Kubernetes/]]
+    1. [[Docker, Compose, Kubernetes]]
     1. [["Cloud"]]
     1. [[PythonAnywhere]]
     1. [[S3 / Amazon Lambda]]
