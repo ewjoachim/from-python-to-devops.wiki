@@ -29,7 +29,7 @@
     1. [[Transactions]]
     1. [[ORM. Django (on the models side)]]
 1. Unix, processes, etc
-    1. [[Unix concepts: Users, Processes, Exit codes, Signals, Env vars, Streams & redirections]]
+    1. [[Unix concepts]]
     1. [[Bash]]
     1. [[SystemD, systemctl, journalctl]]
 1. Devops
