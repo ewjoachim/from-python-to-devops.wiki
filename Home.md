@@ -21,7 +21,7 @@
     1. [[Django and DRF]]
     1. [[Nginx and edge proxy]]
 1. Task queues
-    1. [[A classic backend: RabbitMQ (also, Redis, Kafka...)]]
+    1. [[RabbitMQ]]
     1. [[Celery (flower)]]
 1. Database
     1. [[Postgres, Psycopg]]
