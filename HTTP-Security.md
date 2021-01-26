@@ -36,7 +36,8 @@ And also
 
 # Experiment
 
-From the user point of view, make this page `alert("xss")` with the 3 types of XSS
+From the user point of view, make this page `alert("xss")` with the 3 types of XSS.
+Provide suggestions for fixing them too.
 
 ```python
 from flask import Flask, make_response, request
