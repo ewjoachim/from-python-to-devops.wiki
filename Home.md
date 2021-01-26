@@ -33,7 +33,7 @@
     1. [[Bash]]
     1. [[SystemD, systemctl, journalctl]]
 1. Devops
-    1. [[DevOps, InfrastructureAsCode]]
+    1. [[DevOps, InfrastructureAsCode, Observability]]
     1. [[Monitoring]]
     1. [[Logging (Python logging, standard streams, rsyslog, structured logging)]]
     1. [[Error handling]]
